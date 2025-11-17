@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Exercise Tracker</title>
+  </head>
+  <body>
+    <h1>Exercise Tracker</h1>
+
+    <h2>Create User</h2>
+    <form action="/api/users" method="post">
+      <input type="text" name="username" placeholder="username" required />
+      <button type="submit">Create User</button>
+    </form>
+
+    <h2>Info</h2>
+    <p>GET <code>/api/users</code> to list all users.</p>
+    <p>
+      POST <code>/api/users/:_id/exercises</code> with
+      <code>description</code>, <code>duration</code>, <code>date</code>
+      (optional).
+    </p>
+    <p>
+      GET <code>/api/users/:_id/logs?from=yyyy-mm-dd&to=yyyy-mm-dd&limit=n</code>
+      for logs with filters.
+    </p>
+  </body>
+</html>
